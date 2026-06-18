@@ -1,0 +1,51 @@
+# ==============================================================================
+# 1. Straight.el Package Directories (Do not track downloaded packages)
+# ==============================================================================
+straight/build/
+straight/repos/
+straight/modified/
+straight/accounts.el
+
+# Keep only the straight lockfile (Crucial for multi-machine synchronization!)
+!straight/versions.el
+
+# ==============================================================================
+# 2. Local Customizations & Volatile State
+# ==============================================================================
+# Exclude the local custom file to keep Git history clean
+custom-file.el
+
+# Backup files, autosaves, and lockfiles
+*~
+\#*\#
+.\#*
+
+# Emacs transient state files and persistent histories
+.history
+.subdirs
+auto-save-list/
+elpa/
+eshell/
+tramp
+url/
+places
+bookmarks
+history
+recentf
+savehist
+saveplace
+*-theme.elc
+
+# ==============================================================================
+# 3. Compiled Files
+# ==============================================================================
+*.elc
+*.eln
+
+# ==============================================================================
+# 4. Package Specific Data (Org, PDF-tools, Ivy, etc.)
+# ==============================================================================
+.org-id-locations
+org-journal/
+tramp/
+.smex-items
